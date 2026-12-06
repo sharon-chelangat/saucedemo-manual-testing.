@@ -5,9 +5,10 @@
 **Version:** 1.0
 
 ## 1. Introduction
-This plan describes how I will test SauceDemo (https://www.saucedemo.com), a sample e-commerce web application.
+The purpose for this test plan is to outline the testing approach for  SauceDemo (https://www.saucedemo.com), a sample e-commerce web application.
 
 ## 2. Objectives
+The significant objectives are as follows:
 - Verify that the core user flows work as expected
 - Find and document defects with clear reproduction steps
 - Report test results and quality status
@@ -34,8 +35,8 @@ This plan describes how I will test SauceDemo (https://www.saucedemo.com), a sam
 | Item | Detail |
 |---|---|
 | Application URL | https://www.saucedemo.com |
-| Browsers | Chrome (latest), Firefox (latest) |
-| OS | (add yours) |
+| Browsers | Chrome (latest), Firefox (latest) |Microsoft Edge
+| OS | (Windows) |
 
 ## 6. Test Data
 | Username | Purpose |
@@ -54,12 +55,14 @@ Password for all users: `secret_sauce`
 **Exit:** All planned test cases executed, all defects logged, summary report written.
 
 ## 8. Defect Management
+The defect management process begins from reporting defect through to its closure
 - Tool: Jira
 - Severity: Critical / Major / Minor / Trivial
 - Priority: High / Medium / Low
 - Each bug includes steps, expected vs actual result, environment and screenshot.
+- Defect closure once verification is complete.
 
-## 9. Deliverables
+## 9. Test Deliverables
 - Test plan
 - Test cases with execution results
 - Bug reports
